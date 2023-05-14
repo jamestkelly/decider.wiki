@@ -35,6 +35,7 @@ classDiagram
     Server: +removeChannel()
     Server: +editName()
     class Channel {
+        +String ID
         +String name
         +String type
         +String[] itemIDs
