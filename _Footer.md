@@ -1,6 +1,8 @@
 ### Contact
 
-If you have any questions or feedback, please feel free to contact us via our Discord server. [Invite Link](https://discord.gg/vSv4CnTw42)
+If you have any questions or feedback, please feel free to contact us via our Discord server. 
+
+- [Invite Link](https://discord.gg/vSv4CnTw42)
 
 ### License
 
