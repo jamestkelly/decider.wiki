@@ -45,6 +45,7 @@ classDiagram
     }
     class Item {
         +String id
+        +String type
         -User user
         -String title
         -String body
@@ -84,4 +85,26 @@ classDiagram
         +joinServer()
         +leaveServer()
     }
+```
+
+## Data Storage
+
+The following example snippet is of how a server in its most basic form could be stored in the Firebase Realtime Database.
+
+```json
+{
+  "servers": {
+    "decider": {
+      "name": "Decider",
+      "channels": [
+        {
+          "name": "General",
+          "Items": [
+            ...
+          ]
+        }
+      ]
+    }
+  }
+}
 ```
