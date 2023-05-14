@@ -2,13 +2,13 @@
 
 # Table of Contents
 
-- [Introduction]()
-- [Architecture]()
-- [Design]()
-  - [Front-End]()
-  - [API]()
-- [Testing]()
-- [Deployment]()
+- [Introduction](https://github.com/jamestkelly/decider/wiki/Introduction)
+- [Architecture](https://github.com/jamestkelly/decider/wiki/Architecture)
+- [Design](https://github.com/jamestkelly/decider/wiki/Design)
+  - [Front-End](https://github.com/jamestkelly/decider/wiki/Design#front-end)
+  - [Back-End](https://github.com/jamestkelly/decider/wiki/Design#back-end)
+- [Testing](https://github.com/jamestkelly/decider/wiki/Testing)
+- [Deployment](https://github.com/jamestkelly/decider/wiki/Deployment)
 
 # Getting Started
 
