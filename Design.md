@@ -68,7 +68,7 @@ classDiagram
     class Comment {
         +String userId
         +String body
-        +Date timeStamp
+        +Date timestamp
         +Vote[] votes = []
     }
     class User {
